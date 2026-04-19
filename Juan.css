@@ -1,0 +1,12 @@
+h1{
+	background-color:rgba(204, 147, 3, 0.936);
+}
+body
+{
+            background-image: url("makima.jpg");
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-attachment: fixed;
+            background-position: center;
+            background-color: rgb(27, 35, 123);
+        }
